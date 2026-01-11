@@ -1,0 +1,41 @@
+.card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+  background-color: #f9f9f9;
+}
+
+.valid {
+  border-left: 6px solid #4caf50;
+}
+
+.invalid {
+  border-left: 6px solid #f44336;
+}
+
+.status-badge {
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.green {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.red {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.section {
+  margin-top: 15px;
+}
+
+.section h4 {
+  margin-bottom: 5px;
+}

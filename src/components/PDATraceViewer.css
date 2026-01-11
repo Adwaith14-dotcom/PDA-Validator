@@ -1,0 +1,30 @@
+.trace-viewer {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fefefe;
+}
+
+.trace-card {
+  background-color: #f4f4f4;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.trace-controls button {
+  margin-right: 10px;
+  padding: 6px 12px;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.trace-controls button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}

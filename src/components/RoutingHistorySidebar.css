@@ -1,0 +1,30 @@
+.history-sidebar {
+  margin-top: 30px;
+  padding: 10px;
+  border-left: 4px solid #ccc;
+  background-color: #f9f9f9;
+}
+
+.history-sidebar ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.history-sidebar li {
+  padding: 6px 0;
+  cursor: pointer;
+}
+
+.history-sidebar li:hover {
+  background-color: #eee;
+}
+
+.valid {
+  color: green;
+  margin-right: 6px;
+}
+
+.invalid {
+  color: red;
+  margin-right: 6px;
+}

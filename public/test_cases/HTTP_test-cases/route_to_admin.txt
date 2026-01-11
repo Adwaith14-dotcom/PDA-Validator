@@ -1,0 +1,8 @@
+POST /admin HTTP/1.1
+Host: example.com
+Content-Type: application/json
+X-Route-To: admin-panel
+
+{
+  "action": "reset-password"
+}

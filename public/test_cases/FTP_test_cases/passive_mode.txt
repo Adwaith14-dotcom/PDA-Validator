@@ -1,0 +1,4 @@
+USER passive
+PASS modepass
+PASV
+QUIT

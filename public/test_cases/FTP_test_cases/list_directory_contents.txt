@@ -1,0 +1,4 @@
+USER viewer
+PASS viewpass
+LIST
+QUIT

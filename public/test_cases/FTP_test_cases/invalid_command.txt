@@ -1,0 +1,4 @@
+USER test
+PASS testpass
+FLY /home
+QUIT

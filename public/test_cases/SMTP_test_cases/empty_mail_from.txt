@@ -1,0 +1,7 @@
+HELO mail.example.com
+MAIL FROM:<>
+RCPT TO:<user@example.com>
+DATA
+Hello!
+.
+QUIT

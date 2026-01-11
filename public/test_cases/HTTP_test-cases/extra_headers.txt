@@ -1,0 +1,5 @@
+GET /info HTTP/1.1
+Host: example.com
+Content-Type: application/json
+X-Debug: true
+X-Trace-ID: 12345abc

@@ -1,0 +1,6 @@
+USER multi
+PASS multipass
+CWD /docs
+LIST
+RETR notes.txt
+QUIT

@@ -1,0 +1,6 @@
+HELO mail.example.com
+MAIL FROM:<admin@example.com>
+DATA
+Hello!
+.
+QUIT

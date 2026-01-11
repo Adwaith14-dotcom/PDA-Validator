@@ -1,0 +1,4 @@
+USER downloader
+PASS downloadpass
+RETR report.pdf
+QUIT

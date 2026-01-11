@@ -1,0 +1,6 @@
+DATA
+Hello!
+.
+MAIL FROM:<admin@example.com>
+RCPT TO:<user@example.com>
+QUIT

@@ -1,0 +1,5 @@
+USER admin
+PASS adminpass
+CWD /public
+PWD
+QUIT

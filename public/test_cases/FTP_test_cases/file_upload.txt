@@ -1,0 +1,4 @@
+USER uploader
+PASS uploadpass
+STOR newfile.txt
+QUIT
